@@ -1,6 +1,6 @@
 ### Hey there! 👋
 
-I'm [Gabriel](https://linkedin.com/in/gabriel-gaio), a developer based in Brazil focused on AI engineering and backend.
+I'm [Gabriel](https://linkedin.com/in/gabriel-gaio), a developer based in Brazil focused on AI engineering.
 
 I aim to build solutions to real-world problems.
 
