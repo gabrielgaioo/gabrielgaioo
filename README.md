@@ -1,16 +1,13 @@
-## Hi there 👋
+### Hi, I'm Gabriel 👋
 
-<!--
-**gabrielgaioo/gabrielgaioo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI Engineering & Backend Developer** based in Brazil, focused on building AI agents, APIs, and automation workflows.
 
-Here are some ideas to get you started:
+**Currently working on**
+- [**Criador_de_aulas**](https://github.com/gabrielgaioo/Criador_de_aulas) — an ENEM essay lesson planner powered by Gemini Flash, built with Clean Architecture and SDD
+- Multi-agent orchestration, context management, and backend architecture fundamentals
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tools & Stack**
+`TypeScript` · `Python` · `Gemini API` · `LLMs & AI Agents` · `Clean Architecture` · `Git`
+
+**Reach me**
+[LinkedIn](https://linkedin.com/in/gabriel-gaio) · [Email](gabrielgaiooliveira@gmail.com)
